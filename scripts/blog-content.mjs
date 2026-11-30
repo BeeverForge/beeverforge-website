@@ -1,9 +1,11 @@
 import { humanWork, humanWorkSlug } from './blog-human-work.mjs';
+import { deliveryForecast } from './blog-forecast.mjs';
 
 export const retiredBlogSlugs = ["from-ai-prototype-to-production","model-agnostic-ai-software-factory"];
 export const productionGuideSlug = 'lovable-prototypes-to-businesses';
 export const articles = [
   humanWork,
+  deliveryForecast,
   {
     "slug": productionGuideSlug,
     "date": "2026-11-01",
@@ -503,6 +505,7 @@ export const articles = [
 ].sort((a, b) => b.date.localeCompare(a.date));
 
 export const relatedArticles = {
+  [deliveryForecast.slug]: { slug: humanWorkSlug, en: humanWork.en.title, pt: humanWork.pt.title, es: humanWork.es.title },
   [productionGuideSlug]: {
     slug: humanWorkSlug,
     pt: 'A IA vai substituir programadores?',
