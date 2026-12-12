@@ -6,9 +6,9 @@ export const copy = {
     "locale": "en-IE",
     "og": "en_US",
     "title": "BeeverForge — The Dark Factory for software delivery",
-    "description": "BeeverForge runs the software delivery loop from request and specification to tested, reviewed changes, deployment and feedback under your rules.",
+    "description": "BeeverForge is an autonomous software factory. It orchestrates coding agents, runs your project’s checks and reviews changes under your delivery policies.",
     "pricingTitle": "Enterprise pricing | BeeverForge",
-    "pricingDescription": "Operate BeeverForge Enterprise in your infrastructure, with delivery lanes, corporate single sign-on, role-based access and deployment support.",
+    "pricingDescription": "Run the BeeverForge software factory in your infrastructure, with corporate single sign-on, role-based access and deployment support.",
     "product": "Product",
     "how": "How it works",
     "pricing": "Pricing",
@@ -21,7 +21,7 @@ export const copy = {
     "skip": "Skip to content",
     "eyebrow": "Dark Factory for software delivery",
     "hero": "Software delivery,<br> <em>run by a factory.</em>",
-    "lead": "A request goes in. A tested, reviewed change comes out. BeeverForge follows it through deployment and brings the result back to the requester. Your team decides what to build, what counts as proof and what goes live.",
+    "lead": "BeeverForge takes work from your backlog and coordinates coding agents, project checks and independent review. Your team configures how changes are merged and approves production releases.",
     "watch": "See how it works",
     "pricingLink": "Explore Enterprise",
     "videoHeading": "See a change through to release",
@@ -40,33 +40,33 @@ export const copy = {
     "processLead": "The prototype is the starting point. Carry what you learn into the decisions, engineering and delivery that make the product real.",
     "steps": [
       [
-        "Specify the change",
-        "The virtual Product Owner clarifies requests, drafts work items with testable acceptance criteria and brings them to your team for approval.",
-        "A work item ready for the board"
+        "Start from a ticket",
+        "Describe the change and its acceptance criteria in the board connected to your project.",
+        "A defined piece of work"
       ],
       [
-        "Run the work in lanes",
-        "The board shows where each work item stands. Lanes control how much work runs concurrently, and agents implement each change in an isolated environment.",
-        "An implementation with tests"
+        "Implement the change",
+        "BeeverForge coordinates the coding agent configured for the project to implement the change and prepare a pull request.",
+        "A pull request in your repository"
       ],
       [
-        "Verify before release",
-        "The platform runs your project’s checks. A separate reviewer assesses the change against the acceptance criteria. Your policy controls merge and release approvals.",
-        "Evidence for the release decision"
+        "Run checks and review",
+        "The platform runs the project’s checks and a separate reviewer evaluates the change against the ticket.",
+        "Validation and review results"
       ],
       [
-        "Close the loop",
-        "The factory tracks deployment through the connected pipeline. The virtual Product Owner can bring the outcome back to the requester and use the feedback to shape the next change.",
-        "Feedback for the next request"
+        "Apply your delivery policy",
+        "The project policy controls how the change is merged. With a connected pipeline, BeeverForge can track deployments and wait for human approval before production.",
+        "A release under your rules"
       ]
     ],
     "planEyebrow": "Enterprise",
     "planTitle": "Your software factory.<br>In your infrastructure.",
-    "planLead": "Run the factory in your infrastructure and organize delivery across products with boards, lanes, corporate identity and BeeverForge support.",
+    "planLead": "The entire platform in your company’s infrastructure, with corporate identity and BeeverForge support.",
     "costRule": "AI usage, hosting and third-party services are paid separately from the Enterprise agreement.",
-    "assistedEyebrow": "People govern the factory",
-    "assistedTitle": "From job to craft",
-    "assistedText": "When the factory handles execution, teams can organize human work around expertise and judgment. That changes what people do before a request enters the factory, while it runs and after it ships.",
+    "assistedEyebrow": "One platform · Clear roles",
+    "assistedTitle": "You shape the product. The factory executes.",
+    "assistedText": "Start with your requirements. After the architecture and technical foundation are ready, Enterprise automates implementation and ongoing evolution.",
     "assistedCta": "Discuss the optional assisted start",
     "assistedNote": "BeeverForge can help design the architecture and prepare the technical foundation as an optional service quoted separately.",
     "controlEyebrow": "Clear costs. Clear responsibilities.",
@@ -107,7 +107,7 @@ export const copy = {
     ],
     "finalEyebrow": "BeeverForge Enterprise",
     "finalTitle": "Bring the factory to your delivery process.",
-    "finalText": "Discuss how to connect your backlog, repositories and delivery pipelines with BeeverForge Enterprise.",
+    "finalText": "Discuss the scope, deployment and support your company needs for BeeverForge Enterprise.",
     "openTitle": "Want to run the engineering core yourself?",
     "openText": "The Apache-2.0 open-source core is available independently. It has its own setup and operating costs.",
     "openCta": "Explore the open-source core",
@@ -144,10 +144,10 @@ export const copy = {
     "save": "Save choices",
     "cancel": "Cancel",
     "pricingHero": "BeeverForge <em>Enterprise</em>",
-    "pricingLead": "Operate a Dark Factory for software delivery in your infrastructure, with configurable delivery policies, corporate single sign-on, role-based access and BeeverForge support.",
+    "pricingLead": "Run the BeeverForge software factory in your infrastructure, with corporate single sign-on, role-based access and deployment support.",
     "missionEyebrow": "The delivery loop",
-    "missionTitle": "From request to release.<br> Back to the requester.",
-    "missionLead": "A Dark Factory runs the routine work of software delivery autonomously within the rules your team sets. Use a conversation or an existing backlog to start the same workflow.",
+    "missionTitle": "From backlog to reviewed change",
+    "missionLead": "Connect your work board and repositories. Set the project’s validation commands and delivery policies so BeeverForge can run the workflow on your infrastructure.",
     "missionLeft": "Validate what to build",
     "missionLeftText": "Screens, flows and simulated data help your team see the idea and refine the requirements.",
     "missionRight": "Make it work in the business",
@@ -195,38 +195,33 @@ export const copy = {
     "blogCta": "Discuss your path to production",
     "automationRoles": [
       [
-        "Discovery",
-        "Define the outcome",
-        "Work with the people who need the change. Find the real problem, decide what is worth building and set the acceptance criteria."
+        "Define what to build",
+        "Your product team",
+        "Start with your backlog or requirements. Clarify the workflow, priorities and acceptance criteria before implementation."
       ],
       [
-        "Architecture",
-        "Set the rules",
-        "Own the decisions that are hard to reverse. Turn technical standards into rules and checks the factory can run."
+        "Architecture & technical foundation",
+        "BeeverForge or your team",
+        "Your team can prepare the solution for execution. If you choose the optional assisted start, BeeverForge analyzes the requirements, designs the architecture and prepares the agreed foundation under a proposal."
       ],
       [
-        "Verification",
-        "Judge the evidence",
-        "Decide what counts as proof. Examine risky changes, challenge the result and approve releases under your policy."
-      ],
-      [
-        "Operations",
-        "Improve the factory",
-        "Resolve exceptions. Use what stopped a change to write a better specification, rule or check for the next one."
+        "BeeverForge Automation",
+        "Enterprise · Execution & evolution",
+        "AI agents implement the prepared work. The factory runs configured checks and an independent review by agents. The virtual Product Owner organizes the work and the next changes."
       ]
     ],
-    "automationApproval": "What people learn from each delivery becomes part of how the factory handles the next one.",
+    "automationApproval": "AI agents execute. Your team sets priorities and approves production.",
     "automationCta": "Discuss Enterprise",
     "enterpriseTag": "Control & governance",
-    "enterpriseIntro": "Operate the delivery loop across products in your own infrastructure, with corporate identity and BeeverForge support.",
+    "enterpriseIntro": "The entire platform in your company’s infrastructure, with corporate identity and BeeverForge support.",
     "enterprisePrice": "Contact us",
     "enterpriseTerms": "Scope, capacity and terms agreed in a proposal.",
     "enterpriseFeatures": [
       "Self-hosted platform in customer infrastructure",
-      "Product boards and lanes to manage execution capacity",
-      "Role-based access control (RBAC)",
-      "Single sign-on (SSO) with your identity provider",
-      "Your control over data, credentials and AI models",
+      "Factory automation in a dedicated environment",
+      "RBAC: role-based permissions",
+      "SSO with your corporate identity provider",
+      "Your control over data, credentials and infrastructure",
       "Deployment and support from BeeverForge"
     ],
     "enterpriseCta": "Discuss Enterprise",
@@ -244,9 +239,9 @@ export const copy = {
     "locale": "pt-PT",
     "og": "pt_BR",
     "title": "BeeverForge — A Dark Factory para entrega de software",
-    "description": "A BeeverForge automatiza o ciclo de entrega de software, do pedido à mudança testada e revisada, com deploy, feedback e governança da sua equipe.",
+    "description": "A BeeverForge é uma fábrica autônoma de software que orquestra agentes de código, roda as verificações do projeto e revisa mudanças sob suas regras de entrega.",
     "pricingTitle": "Preços do Enterprise | BeeverForge",
-    "pricingDescription": "Opere a BeeverForge Enterprise na sua infraestrutura, com lanes de entrega, login corporativo, acesso por função e suporte à implantação.",
+    "pricingDescription": "Opere a fábrica de software BeeverForge na sua infraestrutura, com login corporativo, acesso por função e suporte à implantação.",
     "product": "Produto",
     "how": "Como funciona",
     "pricing": "Preços",
@@ -259,7 +254,7 @@ export const copy = {
     "skip": "Ir para o conteúdo",
     "eyebrow": "Dark Factory para entrega de software",
     "hero": "Entrega de software<br> <em>em modo fábrica.</em>",
-    "lead": "Entra um pedido. Sai uma mudança testada e revisada. A BeeverForge acompanha o deploy e devolve o resultado a quem pediu. Sua equipe decide o que construir, quais evidências exigir e o que entra em produção.",
+    "lead": "A BeeverForge parte do seu backlog e coordena agentes de código, verificações do projeto e revisão independente. Sua equipe define as regras de merge e aprova o que entra em produção.",
     "watch": "Veja como funciona",
     "pricingLink": "Conhecer o Enterprise",
     "videoHeading": "Acompanhe uma mudança até a entrega",
@@ -278,33 +273,33 @@ export const copy = {
     "processLead": "O protótipo é o ponto de partida. Leve o que aprendeu para as decisões, a engenharia e a entrega que tornam o produto real.",
     "steps": [
       [
-        "Especificar a mudança",
-        "O Product Owner virtual esclarece o pedido, propõe itens de trabalho com critérios de aceite testáveis e pede a aprovação da sua equipe.",
-        "Item pronto para entrar no board"
+        "Parta de um ticket",
+        "Descreva a mudança e os critérios de aceite no board conectado ao seu projeto.",
+        "Item de trabalho definido"
       ],
       [
-        "Executar em lanes",
-        "O board mostra o andamento dos itens. As lanes definem quanto trabalho pode rodar em paralelo, e os agentes implementam cada mudança em um ambiente isolado.",
-        "Implementação com testes"
+        "Implemente a mudança",
+        "A BeeverForge coordena o agente de código configurado para implementar a mudança e preparar um pull request.",
+        "Pull request no seu repositório"
       ],
       [
-        "Verificar antes de liberar",
-        "A plataforma executa as verificações do projeto. Um revisor independente avalia a mudança contra os critérios de aceite. Sua política define as aprovações de merge e de produção.",
-        "Evidências para decidir a liberação"
+        "Verifique e revise",
+        "A plataforma roda as verificações do projeto. Um revisor independente avalia a mudança com base no ticket.",
+        "Resultados das verificações e da revisão"
       ],
       [
-        "Fechar o ciclo",
-        "A fábrica acompanha o deploy pelo pipeline conectado. O Product Owner virtual pode levar o resultado a quem pediu e usar o feedback para preparar a próxima mudança.",
-        "Feedback para o próximo pedido"
+        "Aplique suas regras de entrega",
+        "A política do projeto define como o merge acontece. Com um pipeline conectado, a BeeverForge pode acompanhar o deploy e aguardar a aprovação humana para produção.",
+        "Entrega sob as regras da sua equipe"
       ]
     ],
     "planEyebrow": "Enterprise",
     "planTitle": "Sua fábrica de software.<br>Na sua infraestrutura.",
-    "planLead": "Rode a fábrica na sua infraestrutura e organize entregas de vários produtos com boards, lanes, identidade corporativa e suporte da BeeverForge.",
+    "planLead": "Toda a plataforma na infraestrutura da sua empresa, com identidade corporativa e suporte BeeverForge.",
     "costRule": "O consumo de IA, a hospedagem e os serviços de terceiros são pagos separadamente da contratação do Enterprise.",
-    "assistedEyebrow": "Pessoas governam a fábrica",
-    "assistedTitle": "Do cargo ao ofício",
-    "assistedText": "Quando a fábrica assume a execução, o trabalho humano pode ser organizado em torno do conhecimento, do julgamento e do talento. Isso muda o que as pessoas fazem antes de um pedido entrar, durante a execução e depois da entrega.",
+    "assistedEyebrow": "Uma plataforma · Papéis claros",
+    "assistedTitle": "Você define o produto. A fábrica executa.",
+    "assistedText": "O trabalho começa com os requisitos do seu projeto. Com a arquitetura e a base técnica prontas, o Enterprise automatiza a implementação e a evolução contínua.",
     "assistedCta": "Falar sobre o arranque opcional",
     "assistedNote": "A BeeverForge pode ajudar a definir a arquitetura e preparar a base técnica como um serviço opcional, com proposta própria.",
     "controlEyebrow": "Custos claros. Responsabilidades claras.",
@@ -345,7 +340,7 @@ export const copy = {
     ],
     "finalEyebrow": "BeeverForge Enterprise",
     "finalTitle": "Leve a fábrica para o seu processo de entrega.",
-    "finalText": "Converse com a gente sobre como conectar seu backlog, repositórios e pipelines de entrega à BeeverForge Enterprise.",
+    "finalText": "Converse com a gente sobre o escopo, a implantação e o suporte que sua empresa precisa para usar a BeeverForge Enterprise.",
     "openTitle": "Quer operar o núcleo de engenharia por conta própria?",
     "openText": "O núcleo open source Apache-2.0 está disponível de forma independente. Tem configuração e custos de operação próprios.",
     "openCta": "Explorar o núcleo open source",
@@ -382,10 +377,10 @@ export const copy = {
     "save": "Guardar escolhas",
     "cancel": "Cancelar",
     "pricingHero": "BeeverForge <em>Enterprise</em>",
-    "pricingLead": "Opere uma Dark Factory para entrega de software na sua infraestrutura, com políticas de entrega configuráveis, login corporativo, acesso por função e suporte da BeeverForge.",
+    "pricingLead": "Opere a fábrica de software BeeverForge na sua infraestrutura, com login corporativo, acesso por função e suporte à implantação.",
     "missionEyebrow": "O ciclo de entrega",
-    "missionTitle": "Do pedido à produção.<br> De volta a quem pediu.",
-    "missionLead": "Uma Dark Factory executa de forma autônoma o trabalho rotineiro de entrega de software, dentro das regras da sua equipe. O ciclo pode começar em uma conversa ou no backlog que você já usa.",
+    "missionTitle": "Do backlog à mudança revisada",
+    "missionLead": "Conecte seu board de trabalho e seus repositórios. Configure os comandos de verificação e as regras de entrega para a BeeverForge executar o fluxo na sua infraestrutura.",
     "missionLeft": "Valide o que vai construir",
     "missionLeftText": "Ecrãs, percursos e dados simulados ajudam a equipa a visualizar a ideia e refinar os requisitos.",
     "missionRight": "Ponha o produto a trabalhar no negócio",
@@ -433,38 +428,33 @@ export const copy = {
     "blogCta": "Falar sobre o caminho até à produção",
     "automationRoles": [
       [
-        "Descoberta",
-        "Definir o resultado",
-        "Trabalhe com quem precisa da mudança. Entenda o problema, decida o que vale construir e defina os critérios de aceite."
+        "Defina o que construir",
+        "Sua equipe de produto",
+        "Parta do seu backlog ou dos requisitos do projeto. Alinhe os fluxos, as prioridades e os critérios de aceite antes da implementação."
       ],
       [
-        "Arquitetura",
-        "Definir as regras",
-        "Responda pelas decisões difíceis de reverter. Transforme padrões técnicos em regras e verificações que a fábrica consegue executar."
+        "Arquitetura e base técnica",
+        "BeeverForge ou a sua equipa",
+        "A sua equipa pode preparar a solução para execução. Se optar pelo arranque assistido, a BeeverForge analisa os requisitos, desenha a arquitetura e prepara a base acordada, sob proposta."
       ],
       [
-        "Verificação",
-        "Julgar as evidências",
-        "Defina o que comprova a entrega. Examine mudanças de maior risco, questione o resultado e aprove releases de acordo com sua política."
-      ],
-      [
-        "Operação",
-        "Melhorar a fábrica",
-        "Resolva as exceções. Use o que travou uma mudança para escrever uma especificação, regra ou verificação melhor para a próxima."
+        "Automação BeeverForge",
+        "Enterprise · Execução e evolução",
+        "Agentes de IA implementam o trabalho preparado. A fábrica executa as verificações configuradas e uma revisão independente por agentes. O Product Owner virtual organiza o trabalho e as próximas alterações."
       ]
     ],
-    "automationApproval": "O que as pessoas aprendem em cada entrega passa a orientar o trabalho da fábrica na seguinte.",
+    "automationApproval": "Os agentes de IA executam. A sua equipa define prioridades e aprova a produção.",
     "automationCta": "Falar sobre Enterprise",
     "enterpriseTag": "Controlo e governança",
-    "enterpriseIntro": "Opere o ciclo de entrega de vários produtos na sua infraestrutura, com identidade corporativa e suporte da BeeverForge.",
+    "enterpriseIntro": "Toda a plataforma na infraestrutura da sua empresa, com identidade corporativa e suporte BeeverForge.",
     "enterprisePrice": "A consultar",
     "enterpriseTerms": "Âmbito, capacidade e condições definidos por proposta.",
     "enterpriseFeatures": [
-      "Plataforma self-hosted na infraestrutura da sua empresa",
-      "Boards por produto e lanes para gerir a capacidade de execução",
-      "Controle de acesso por função (RBAC)",
-      "Login único (SSO) com sua identidade corporativa",
-      "Controle sobre dados, credenciais e modelos de IA",
+      "Plataforma self-hosted na infraestrutura do cliente",
+      "Automação da fábrica num ambiente dedicado",
+      "RBAC: permissões por função",
+      "SSO com a identidade corporativa",
+      "Dados, credenciais e infraestrutura sob o seu controlo",
       "Implantação e suporte da BeeverForge"
     ],
     "enterpriseCta": "Falar sobre Enterprise",
@@ -482,9 +472,9 @@ export const copy = {
     "locale": "es-ES",
     "og": "es_ES",
     "title": "BeeverForge — La Dark Factory para la entrega de software",
-    "description": "BeeverForge automatiza el ciclo de entrega, desde la solicitud hasta el cambio probado y revisado, con despliegue, feedback y gobernanza de su equipo.",
+    "description": "BeeverForge es una fábrica autónoma de software que coordina agentes de código, ejecuta las verificaciones del proyecto y revisa cambios según sus políticas de entrega.",
     "pricingTitle": "Precios de Enterprise | BeeverForge",
-    "pricingDescription": "Opere BeeverForge Enterprise en su infraestructura, con carriles de entrega, inicio de sesión corporativo, acceso por roles y soporte de implantación.",
+    "pricingDescription": "Ejecute la fábrica de software BeeverForge en su infraestructura, con inicio de sesión corporativo, acceso por roles y soporte para la implantación.",
     "product": "Producto",
     "how": "Cómo funciona",
     "pricing": "Precios",
@@ -497,7 +487,7 @@ export const copy = {
     "skip": "Ir al contenido",
     "eyebrow": "Dark Factory para la entrega de software",
     "hero": "Entrega de software<br> <em>en modo fábrica.</em>",
-    "lead": "Entra una solicitud. Sale un cambio probado y revisado. BeeverForge sigue el despliegue y devuelve el resultado a quien lo pidió. Su equipo decide qué construir, qué pruebas exigir y qué pasa a producción.",
+    "lead": "BeeverForge toma trabajo de su backlog y coordina agentes de código, verificaciones del proyecto y revisión independiente. Su equipo define las reglas de integración y aprueba el paso a producción.",
     "watch": "Vea cómo funciona",
     "pricingLink": "Conocer Enterprise",
     "videoHeading": "Siga un cambio hasta su entrega",
@@ -516,33 +506,33 @@ export const copy = {
     "processLead": "El prototipo es el punto de partida. Lleve lo aprendido a las decisiones, la ingeniería y la entrega que hacen real el producto.",
     "steps": [
       [
-        "Especificar el cambio",
-        "El Product Owner virtual aclara la solicitud, propone tareas con criterios de aceptación verificables y pide la aprobación de su equipo.",
-        "Una tarea lista para el tablero"
+        "Parta de un ticket",
+        "Describa el cambio y sus criterios de aceptación en el tablero conectado a su proyecto.",
+        "Una tarea definida"
       ],
       [
-        "Ejecutar en lanes",
-        "El tablero muestra el estado de cada tarea. Los carriles de ejecución regulan el trabajo en paralelo y los agentes implementan cada cambio en un entorno aislado.",
-        "Una implementación con pruebas"
+        "Implemente el cambio",
+        "BeeverForge coordina el agente de código configurado para implementar el cambio y preparar un pull request.",
+        "Un pull request en su repositorio"
       ],
       [
-        "Verificar antes de liberar",
-        "La plataforma ejecuta las verificaciones del proyecto. Un revisor independiente evalúa el cambio según los criterios de aceptación. Su política define las aprobaciones para la integración y el paso a producción.",
-        "Evidencias para decidir la entrega"
+        "Verifique y revise",
+        "La plataforma ejecuta las verificaciones del proyecto. Un revisor independiente evalúa el cambio según el ticket.",
+        "Resultados de las verificaciones y la revisión"
       ],
       [
-        "Cerrar el ciclo",
-        "La fábrica sigue el despliegue en el pipeline conectado. El Product Owner virtual puede compartir el resultado con quien lo pidió e incorporar sus comentarios al siguiente cambio.",
-        "Comentarios para la siguiente solicitud"
+        "Aplique su política de entrega",
+        "La política del proyecto determina cómo se integra el cambio. Con un pipeline conectado, BeeverForge puede seguir el despliegue y esperar la aprobación humana para pasar a producción.",
+        "Una entrega bajo sus reglas"
       ]
     ],
     "planEyebrow": "Enterprise",
     "planTitle": "Su fábrica de software.<br>En su infraestructura.",
-    "planLead": "Ejecute la fábrica en su infraestructura y organice la entrega de varios productos con tableros, carriles, identidad corporativa y soporte de BeeverForge.",
+    "planLead": "Toda la plataforma en la infraestructura de su empresa, con identidad corporativa y soporte BeeverForge.",
     "costRule": "El consumo de IA, el alojamiento y los servicios de terceros se pagan por separado del acuerdo de Enterprise.",
-    "assistedEyebrow": "Las personas gobiernan la fábrica",
-    "assistedTitle": "Del puesto al oficio",
-    "assistedText": "Cuando la fábrica se encarga de la ejecución, el trabajo humano puede organizarse en torno al conocimiento, el criterio y el talento. Esto cambia lo que hacen las personas antes de cada solicitud, durante la ejecución y después de la entrega.",
+    "assistedEyebrow": "Una plataforma · Funciones claras",
+    "assistedTitle": "Usted define el producto. La fábrica ejecuta.",
+    "assistedText": "El trabajo comienza con los requisitos de su proyecto. Una vez preparadas la arquitectura y la base técnica, Enterprise automatiza la implementación y la evolución.",
     "assistedCta": "Hablar del arranque opcional",
     "assistedNote": "BeeverForge puede ayudar a diseñar la arquitectura y preparar la base técnica como un servicio opcional con propuesta propia.",
     "controlEyebrow": "Costes claros. Responsabilidades claras.",
@@ -583,7 +573,7 @@ export const copy = {
     ],
     "finalEyebrow": "BeeverForge Enterprise",
     "finalTitle": "Lleve la fábrica a su proceso de entrega.",
-    "finalText": "Hablemos de cómo conectar su backlog, repositorios y pipelines de entrega con BeeverForge Enterprise.",
+    "finalText": "Hablemos del alcance, la implantación y el soporte que su empresa necesita para usar BeeverForge Enterprise.",
     "openTitle": "¿Prefiere operar el núcleo de ingeniería por su cuenta?",
     "openText": "El núcleo open source Apache-2.0 está disponible de forma independiente. Tiene configuración y costes de operación propios.",
     "openCta": "Explorar el núcleo open source",
@@ -620,10 +610,10 @@ export const copy = {
     "save": "Guardar preferencias",
     "cancel": "Cancelar",
     "pricingHero": "BeeverForge <em>Enterprise</em>",
-    "pricingLead": "Opere una Dark Factory para la entrega de software en su infraestructura, con políticas de entrega configurables, inicio de sesión corporativo, acceso por roles y soporte de BeeverForge.",
+    "pricingLead": "Ejecute la fábrica de software BeeverForge en su infraestructura, con inicio de sesión corporativo, acceso por roles y soporte para la implantación.",
     "missionEyebrow": "El ciclo de entrega",
-    "missionTitle": "De la solicitud a producción.<br> De vuelta a quien la hizo.",
-    "missionLead": "Una Dark Factory ejecuta de forma autónoma el trabajo rutinario de entrega de software siguiendo las reglas de su equipo. El ciclo puede comenzar con una conversación o en el backlog que ya utiliza.",
+    "missionTitle": "Del backlog al cambio revisado",
+    "missionLead": "Conecte su tablero y sus repositorios. Configure los comandos de verificación y las políticas de entrega para que BeeverForge ejecute el flujo en su infraestructura.",
     "missionLeft": "Valide lo que va a construir",
     "missionLeftText": "Pantallas, flujos y datos simulados ayudan al equipo a visualizar la idea y refinar los requisitos.",
     "missionRight": "Ponga el producto a trabajar en el negocio",
@@ -671,38 +661,33 @@ export const copy = {
     "blogCta": "Hablar del camino hasta producción",
     "automationRoles": [
       [
-        "Descubrimiento",
-        "Definir el resultado",
-        "Trabaje con quien necesita el cambio. Entienda el problema, decida qué vale la pena construir y defina los criterios de aceptación."
+        "Defina qué construir",
+        "Su equipo de producto",
+        "Parta de su backlog o de los requisitos del proyecto. Aclare los flujos, las prioridades y los criterios de aceptación antes de implementar."
       ],
       [
-        "Arquitectura",
-        "Definir las reglas",
-        "Asuma las decisiones difíciles de revertir. Convierta los estándares técnicos en reglas y verificaciones que la fábrica pueda ejecutar."
+        "Arquitectura y base técnica",
+        "BeeverForge o su equipo",
+        "Su equipo puede preparar la solución para ejecutar. Si elige el arranque asistido opcional, BeeverForge analiza los requisitos, diseña la arquitectura y prepara la base acordada bajo propuesta."
       ],
       [
-        "Verificación",
-        "Evaluar las evidencias",
-        "Defina qué demuestra la entrega. Examine los cambios de mayor riesgo, cuestione el resultado y apruebe los pasos a producción según su política."
-      ],
-      [
-        "Operación",
-        "Mejorar la fábrica",
-        "Resuelva las excepciones. Use lo que bloqueó un cambio para escribir una especificación, regla o verificación mejor para el siguiente."
+        "Automatización BeeverForge",
+        "Enterprise · Ejecución y evolución",
+        "Los agentes de IA implementan el trabajo preparado. La fábrica ejecuta las verificaciones configuradas y una revisión independiente por agentes. El Product Owner virtual organiza el trabajo y los siguientes cambios."
       ]
     ],
-    "automationApproval": "Lo que las personas aprenden en cada entrega guía el trabajo de la fábrica en la siguiente.",
+    "automationApproval": "Los agentes de IA ejecutan. Su equipo define prioridades y aprueba la producción.",
     "automationCta": "Hablar de Enterprise",
     "enterpriseTag": "Control y gobernanza",
-    "enterpriseIntro": "Opere el ciclo de entrega de varios productos en su infraestructura, con identidad corporativa y soporte de BeeverForge.",
+    "enterpriseIntro": "Toda la plataforma en la infraestructura de su empresa, con identidad corporativa y soporte BeeverForge.",
     "enterprisePrice": "A consultar",
     "enterpriseTerms": "Alcance, capacidad y condiciones acordados en propuesta.",
     "enterpriseFeatures": [
-      "Plataforma self-hosted en su infraestructura",
-      "Tableros por producto y carriles para gestionar la capacidad de ejecución",
-      "Control de acceso por roles (RBAC)",
-      "Inicio de sesión único (SSO) con su identidad corporativa",
-      "Control de los datos, las credenciales y los modelos de IA",
+      "Plataforma self-hosted en la infraestructura del cliente",
+      "Automatización de la fábrica en un entorno dedicado",
+      "RBAC: permisos por función",
+      "SSO con la identidad corporativa",
+      "Control de datos, credenciales e infraestructura",
       "Implantación y soporte de BeeverForge"
     ],
     "enterpriseCta": "Hablar de Enterprise",
