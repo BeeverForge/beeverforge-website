@@ -137,3 +137,49 @@ body .consent-panel{max-width:960px;gap:16px;padding:20px 22px;border-radius:10p
     font-size: clamp(40px, 9.5vw, 58px);
   }
 }
+
+.m-product-owner {
+  border-top: 1px solid var(--m-line);
+  scroll-margin-top: 90px;
+}
+.m-product-owner-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: clamp(24px, 7vw, 110px);
+  align-items: center;
+}
+.marketing-main .m-product-owner-lead {
+  max-width: 46ch;
+  margin: 22px 0 0;
+  line-height: 1.7;
+}
+.m-product-owner-example {
+  padding: clamp(22px, 4vw, 40px);
+  border: 1px solid var(--m-line);
+  border-radius: 10px;
+  background: var(--m-card);
+}
+.m-product-owner-example blockquote {
+  margin: 18px 0;
+  padding-left: 18px;
+  border-left: 2px solid var(--m-accent);
+}
+.marketing-main .m-product-owner-example blockquote p {
+  margin: 0;
+  color: var(--m-ink);
+  font-size: clamp(19px, 2vw, 25px);
+  line-height: 1.35;
+}
+.marketing-main .m-product-owner-example > p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+@media (max-width: 740px) {
+  .m-product-owner-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .m-hero .actions {
+    flex-wrap: wrap;
+  }
+}

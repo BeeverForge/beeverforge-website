@@ -19,9 +19,9 @@ export const copy = {
     "language": "Language",
     "theme": "Change colour theme",
     "skip": "Skip to content",
-    "eyebrow": "Dark Factory for software delivery",
-    "hero": "Software delivery,<br> <em>run by a factory.</em>",
-    "lead": "BeeverForge takes work from your backlog and coordinates coding agents, project checks and independent review. Your team configures how changes are merged and approves production releases.",
+    "eyebrow": "Autonomous software factory",
+    "hero": "Run your own<br> <em>Dark Factory.</em>",
+    "lead": "Connect your repositories, choose your agents and define your delivery policies. BeeverForge coordinates execution, runs your project’s checks and sends each change through independent review.",
     "watch": "See how it works",
     "pricingLink": "Explore Enterprise",
     "videoHeading": "See a change through to release",
@@ -146,7 +146,7 @@ export const copy = {
     "pricingHero": "BeeverForge <em>Enterprise</em>",
     "pricingLead": "Run the BeeverForge software factory in your infrastructure, with corporate single sign-on, role-based access and deployment support.",
     "missionEyebrow": "The delivery loop",
-    "missionTitle": "From backlog to reviewed change",
+    "missionTitle": "How the factory runs",
     "missionLead": "Connect your work board and repositories. Set the project’s validation commands and delivery policies so BeeverForge can run the workflow on your infrastructure.",
     "missionLeft": "Validate what to build",
     "missionLeftText": "Screens, flows and simulated data help your team see the idea and refine the requirements.",
@@ -231,7 +231,16 @@ export const copy = {
       "Request a quote from CastelloSoft",
       "Learn about the work with Fink"
     ],
-    "redirect": "Continue to BeeverForge Enterprise"
+    "redirect": "Continue to BeeverForge Enterprise",
+    "virtualPO": {
+      "label": "Virtual Product Owner",
+      "title": "Ask about your product. Request the next change.",
+      "lead": "The virtual Product Owner uses the product’s documentation, previous decisions and work history. Your business teams can get answers and request changes in the same conversation.",
+      "exampleLabel": "Example request",
+      "example": "Can we export approved invoices by date range?",
+      "outcome": "The Product Owner checks the existing workflow, clarifies the request and drafts a ticket with acceptance criteria. Once your team approves it, the work can go into the factory’s queue.",
+      "link": "Meet the virtual Product Owner"
+    }
   },
   "pt": {
     "lang": "pt-BR",
@@ -252,9 +261,9 @@ export const copy = {
     "language": "Idioma",
     "theme": "Mudar tema de cores",
     "skip": "Ir para o conteúdo",
-    "eyebrow": "Dark Factory para entrega de software",
-    "hero": "Entrega de software<br> <em>em modo fábrica.</em>",
-    "lead": "A BeeverForge parte do seu backlog e coordena agentes de código, verificações do projeto e revisão independente. Sua equipe define as regras de merge e aprova o que entra em produção.",
+    "eyebrow": "Fábrica autônoma de software",
+    "hero": "Opere sua própria<br> <em>Dark Factory.</em>",
+    "lead": "Conecte seus repositórios, escolha seus agentes e defina suas regras de entrega. A BeeverForge coordena a execução, roda as verificações do projeto e encaminha cada mudança para revisão independente.",
     "watch": "Veja como funciona",
     "pricingLink": "Conhecer o Enterprise",
     "videoHeading": "Acompanhe uma mudança até a entrega",
@@ -379,7 +388,7 @@ export const copy = {
     "pricingHero": "BeeverForge <em>Enterprise</em>",
     "pricingLead": "Opere a fábrica de software BeeverForge na sua infraestrutura, com login corporativo, acesso por função e suporte à implantação.",
     "missionEyebrow": "O ciclo de entrega",
-    "missionTitle": "Do backlog à mudança revisada",
+    "missionTitle": "Como a fábrica opera",
     "missionLead": "Conecte seu board de trabalho e seus repositórios. Configure os comandos de verificação e as regras de entrega para a BeeverForge executar o fluxo na sua infraestrutura.",
     "missionLeft": "Valide o que vai construir",
     "missionLeftText": "Ecrãs, percursos e dados simulados ajudam a equipa a visualizar a ideia e refinar os requisitos.",
@@ -464,7 +473,16 @@ export const copy = {
       "Solicitar proposta à CastelloSoft",
       "Conhecer o trabalho com a Fink"
     ],
-    "redirect": "Acessar a BeeverForge Enterprise"
+    "redirect": "Acessar a BeeverForge Enterprise",
+    "virtualPO": {
+      "label": "Product Owner virtual",
+      "title": "Converse com seu produto. Peça a próxima mudança.",
+      "lead": "O PO virtual consulta a documentação, as decisões registradas e o histórico de entregas do produto. A equipe de negócio pode tirar dúvidas e pedir mudanças na mesma conversa.",
+      "exampleLabel": "Exemplo de pedido",
+      "example": "Podemos exportar as faturas aprovadas por período?",
+      "outcome": "O PO virtual consulta o fluxo atual, esclarece o pedido e prepara um ticket com critérios de aceite. Quando a equipe aprova, a demanda pode seguir para a fila da fábrica.",
+      "link": "Conheça o PO virtual"
+    }
   },
   "es": {
     "lang": "es",
@@ -485,9 +503,9 @@ export const copy = {
     "language": "Idioma",
     "theme": "Cambiar tema de color",
     "skip": "Ir al contenido",
-    "eyebrow": "Dark Factory para la entrega de software",
-    "hero": "Entrega de software<br> <em>en modo fábrica.</em>",
-    "lead": "BeeverForge toma trabajo de su backlog y coordina agentes de código, verificaciones del proyecto y revisión independiente. Su equipo define las reglas de integración y aprueba el paso a producción.",
+    "eyebrow": "Fábrica autónoma de software",
+    "hero": "Opere su propia<br> <em>Dark Factory.</em>",
+    "lead": "Conecte sus repositorios, elija sus agentes y defina sus políticas de entrega. BeeverForge coordina la ejecución, realiza las verificaciones del proyecto y somete cada cambio a una revisión independiente.",
     "watch": "Vea cómo funciona",
     "pricingLink": "Conocer Enterprise",
     "videoHeading": "Siga un cambio hasta su entrega",
@@ -612,7 +630,7 @@ export const copy = {
     "pricingHero": "BeeverForge <em>Enterprise</em>",
     "pricingLead": "Ejecute la fábrica de software BeeverForge en su infraestructura, con inicio de sesión corporativo, acceso por roles y soporte para la implantación.",
     "missionEyebrow": "El ciclo de entrega",
-    "missionTitle": "Del backlog al cambio revisado",
+    "missionTitle": "Cómo opera la fábrica",
     "missionLead": "Conecte su tablero y sus repositorios. Configure los comandos de verificación y las políticas de entrega para que BeeverForge ejecute el flujo en su infraestructura.",
     "missionLeft": "Valide lo que va a construir",
     "missionLeftText": "Pantallas, flujos y datos simulados ayudan al equipo a visualizar la idea y refinar los requisitos.",
@@ -697,6 +715,15 @@ export const copy = {
       "Solicitar una cotización a CastelloSoft",
       "Conocer el trabajo con Fink"
     ],
-    "redirect": "Ir a BeeverForge Enterprise"
+    "redirect": "Ir a BeeverForge Enterprise",
+    "virtualPO": {
+      "label": "Product Owner virtual",
+      "title": "Converse con su producto. Pida el siguiente cambio.",
+      "lead": "El Product Owner virtual consulta la documentación, las decisiones registradas y el historial de entregas del producto. El equipo de negocio puede aclarar dudas y pedir cambios en la misma conversación.",
+      "exampleLabel": "Ejemplo de solicitud",
+      "example": "¿Podemos exportar las facturas aprobadas por período?",
+      "outcome": "El Product Owner virtual consulta el flujo actual, aclara la solicitud y prepara una tarea con criterios de aceptación. Cuando el equipo la aprueba, puede pasar a la cola de la fábrica.",
+      "link": "Conozca al Product Owner virtual"
+    }
   }
 };
